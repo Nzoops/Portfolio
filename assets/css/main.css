@@ -645,5 +645,5 @@ body::after {
 .week i { width: 10px; height: 18px; border-radius: 3px; border: 1px solid var(--line); background: var(--paper); }
 .week i.on { background: var(--accent); border-color: var(--accent); }
 .week i.half { background: linear-gradient(to top, var(--accent) 50%, var(--paper) 50%); border-color: var(--accent); }
-.formats__cta { margin-top: 28px; display: flex; justify-content: center; }
+.formats__cta { margin-top: clamp(40px, 5vw, 64px); display: flex; justify-content: center; }
 #work + #content { padding-top: 0; }
