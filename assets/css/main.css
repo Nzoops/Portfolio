@@ -262,7 +262,9 @@ section { padding-block: clamp(72px, 10vw, 136px); }
 .project__shot--code { display: grid; place-items: center; background: var(--paper); font-family: var(--f-mono); font-size: var(--s-sm); color: var(--muted); padding: 20px; text-align: left; }
 .project__shot--code pre { margin: 0; white-space: pre; overflow: hidden; }
 .project__shot--code .k { color: var(--accent); }
-.project__body { padding: 22px; display: grid; gap: 10px; align-content: start; }
+/* Title, meta line, description (takes the spare height), then the chips pinned to the bottom of the card. */
+.project__body { padding: 22px; display: grid; gap: 10px; grid-template-rows: auto auto 1fr auto; }
+.project__body .chips { align-self: end; }
 .project__top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
 .project h3 { font-size: var(--s-lg); }
 .project__arrow { width: 20px; height: 20px; flex: none; transition: transform .4s var(--ease); }
